@@ -4,7 +4,8 @@
 
 English · [Русский](README.ru.md)
 
-![SilFetch displaying a rotating CachyOS logo and system information](assets/preview.png)
+<img width="892" height="406" alt="preview" src="https://github.com/user-attachments/assets/5ce40f92-3c05-45a7-9b14-4b2724d3a95f" />
+
 
 SilFetch pairs information from your machine with one of **570 built-in logos**. On an interactive terminal, the logo rotates in 3D; press **q** or **Enter** to stop and leave the summary on screen.
 
