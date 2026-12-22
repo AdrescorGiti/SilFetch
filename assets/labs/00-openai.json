@@ -1,0 +1,12 @@
+{
+  "names": [
+    "OpenAI"
+  ],
+  "art": "                                    \n                                    \n                                    \n                                    \n              ⢀⣠⣤⣤⣀                 \n            ⢀⣴⠛⠉ ⢀⣹⡿⠶⠶⠶⣦⡀           \n          ⢀⣴⣾⡇ ⣴⠾⠋⠁⣀⣤⣀ ⠈⢻⡄          \n         ⣰⡟ ⢸⡇ ⣿⣠⣴⣾⣏⠁⠙⠻⢶⣼⡇          \n         ⣿  ⢸⡇ ⣿⠉  ⠉⣿⢶⣤⡀⠈⢻⡄         \n         ⠘⣧⡀⠈⠛⠷⣿⣀  ⣀⣿ ⢸⡇  ⣿         \n          ⢸⡟⠷⣦⣄⢀⣹⡿⠟⠋⣿ ⢸⡇⢀⣼⠏         \n          ⠸⣧⡀ ⠉⠛⠁⢀⣤⡶⠟ ⢸⡿⠟⠁          \n           ⠈⠛⠶⠶⠶⣾⣏⠁ ⣀⣴⠟⠁            \n                 ⠉⠛⠛⠋⠁              \n                                    \n                                    \n                                    \n                                    ",
+  "source": "https://openai.com/brand/",
+  "asset_url": "https://assets.ctfassets.net/kftzwdyauwt9/1HZOG40P2AQ264b9J2jklX/c16adce3ceff2f2c98669a1c5e100dd9/OpenAI-logos.zip",
+  "asset_member": "OpenAI-logos/SVGs/OAI_OpenAI-Blossom_Black.svg",
+  "asset_sha256": "75c1e9fffa5e8c437bec1d67197a73992bca45d166c6ff23215185dea8fae92a",
+  "rights": "OpenAI, all rights reserved; see its official brand/Trademark Usage Terms. Not covered by the Fastfetch MIT notice.",
+  "notes": "Local monochrome terminal rendering of the Blossom, not an official brand asset or endorsement. The full source canvas and embedded clear space are preserved; source SVG itself is not bundled."
+}
