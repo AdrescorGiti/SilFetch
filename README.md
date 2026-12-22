@@ -1,6 +1,6 @@
 # SilFetch
 
-**Your system, in motion.** A terminal system summary with rotating 3D logos, written in Silbón.
+**Your system, in motion.** A terminal system summary with rotating 3D logos, written in the experimental programming language Silbón.
 
 English · [Русский](README.ru.md)
 
@@ -18,7 +18,7 @@ curl -fsSL https://raw.githubusercontent.com/AdrescorGiti/SilFetch/main/install.
 silfetch
 ```
 
-The installer needs `curl` or `wget` and downloads a prebuilt binary to `~/.local/bin/silfetch`. It does not require sudo or a compiler. If your shell cannot find the command, add the directory to your PATH:
+The installer needs `curl` or `wget` and downloads a prebuilt binary to `~/.local/bin/silfetch`. It does not require sudo. If your shell cannot find the command, add the directory to your PATH:
 
 ```sh
 export PATH="$HOME/.local/bin:$PATH"
@@ -46,18 +46,7 @@ The catalog includes 544 artworks from Fastfetch 2.72.0, 25 AI lab and product e
 
 Animation requires an interactive terminal and a monospace font with Braille characters. Redirected output and JSON do not animate. Color can be controlled with `--color always|never|auto` or `NO_COLOR=1`.
 
-## Build from source
-
-An Ascension Silbón compiler with `.sl` support is required. On Linux x86-64 with glibc:
-
-```sh
-git clone https://github.com/AdrescorGiti/SilFetch.git
-cd SilFetch
-./build.sh
-./build/silfetch
-```
-
-Set `SILBONC=/path/to/silbonc` if the compiler is not in PATH. `./build.sh --install` builds and installs to `~/.local/bin`; `SILFETCH_BINDIR` changes the destination. `OPT_LEVEL` accepts 0–3.
+## System information and configuration
 
 SilFetch reads Linux system information from sources including `/proc` and `/sys`. Detection can vary in containers, SSH sessions and different desktop environments. JSONC profiles are supported via `-c profile.jsonc`; see the [Russian documentation](README.ru.md) for an example and format limitations.
 
